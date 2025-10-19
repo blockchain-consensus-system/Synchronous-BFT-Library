@@ -1,0 +1,12 @@
+consensus:
+15: Sonic //sync BA 
+16: ADDNR //sync BA by Abraham et al. (FC 2019) 
+25: Sonic-MBA
+26: ADDNR-MBA
+27: SyncHotStuff-MBA
+35: BFT-SV-Sonic-MBA
+36: SyncHotStuff-Original-Fixed-Leader // Abraham et al. (S&P 2022)
+37: SyncHotStuff-Original-Rotated-Leader // Abraham et al. (Optimal Good-case Latency for Rotating Leader Synchronous BFT)
+
+ maliciousMode:
+ 0: 0--(f-1) are the crash nodes
